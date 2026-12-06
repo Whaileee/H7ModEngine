@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 256" width="960" height="256" role="img" aria-label="H7ModEngine">
+  <title>H7ModEngine</title>
+  <style>
+    /* mid-tone colours readable on light and dark pages alike (GitHub's theme need not match the OS one) */
+    .name { font: 700 96px Georgia, "Times New Roman", serif; fill: #7E57C2; }
+    .h7 { fill: #C77800; }
+    .tag { font: 600 28px "Segoe UI", Helvetica, Arial, sans-serif; fill: #9575CD; letter-spacing: 3px; }
+  </style>
+  <g>
+  <defs>
+    <linearGradient id="w-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7E57C2"/>
+      <stop offset="1" stop-color="#311B92"/>
+    </linearGradient>
+    <linearGradient id="w-gear" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE082"/>
+      <stop offset="0.5" stop-color="#FFB300"/>
+      <stop offset="1" stop-color="#C77800"/>
+    </linearGradient>
+    <mask id="w-moon">
+      <rect width="256" height="256" fill="#fff"/>
+      <circle cx="142" cy="112" r="31" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M112.81 25.12 L115.88 6.60 L140.12 6.60 L143.19 25.12 L166.28 31.30 L178.20 16.81 L199.19 28.93 L192.60 46.50 L209.50 63.40 L227.07 56.81 L239.19 77.80 L224.70 89.72 L230.88 112.81 L249.40 115.88 L249.40 140.12 L230.88 143.19 L224.70 166.28 L239.19 178.20 L227.07 199.19 L209.50 192.60 L192.60 209.50 L199.19 227.07 L178.20 239.19 L166.28 224.70 L143.19 230.88 L140.12 249.40 L115.88 249.40 L112.81 230.88 L89.72 224.70 L77.80 239.19 L56.81 227.07 L63.40 209.50 L46.50 192.60 L28.93 199.19 L16.81 178.20 L31.30 166.28 L25.12 143.19 L6.60 140.12 L6.60 115.88 L25.12 112.81 L31.30 89.72 L16.81 77.80 L28.93 56.81 L46.50 63.40 L63.40 46.50 L56.81 28.93 L77.80 16.81 L89.72 31.30 Z" fill="url(#w-gear)"/>
+  <circle cx="128" cy="128" r="90" fill="#1A0B3D"/>
+  <path d="M128 50 L184 68 L184 132 C184 166 161 190 128 207 C95 190 72 166 72 132 L72 68 Z"
+        fill="url(#w-shield)" stroke="#FFB300" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="124" cy="126" r="38" fill="#FFE082" mask="url(#w-moon)"/>
+  <circle cx="164" cy="82" r="8" fill="#FFB300"/>
+  <circle cx="164" cy="82" r="20" fill="none" stroke="#FFE082" stroke-width="2" stroke-dasharray="4 5" opacity="0.8"/>
+  </g>
+  <text x="280" y="138" class="name" textLength="650" lengthAdjust="spacingAndGlyphs"><tspan class="h7">H7</tspan>ModEngine</text>
+  <text x="284" y="188" class="tag" textLength="520" lengthAdjust="spacing">LUA MODDING FOR HEROES VII</text>
+</svg>

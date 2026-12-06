@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/logo-wordmark.svg" alt="H7ModEngine logo" width="560"></p>
+
 # H7ModEngine
 
 A Lua 5.4 modding engine for **Might & Magic Heroes VII** (v2.2.1, 64-bit).
